@@ -1,0 +1,173 @@
+/* =========================
+   BASE
+========================= */
+
+body {
+    font-family: 'ChillChirp', sans-serif;
+    background: #16594d;
+    margin: 0;
+    padding: 24px;
+}
+
+@font-face {
+    font-family: 'ChillChirp';
+    src: url('img/Chill\ Chrip\ Free\ font.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/* =========================
+   CARD / CONTAINER
+========================= */
+
+.card {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   TIPOGRAFIA
+========================= */
+
+h1 {
+    color: #16594d;
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    font-size: 16px;
+    margin: 0 0 6px;
+    color: #16594d;
+}
+
+
+/* =========================
+   GRID / LAYOUT
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 1px;
+    border: 2px solid #16594d;
+    border-radius: 10px;
+    outline: none;
+}
+
+input[type="file"] {
+    padding: 4px 2.5px;
+    background: #fff;
+}
+
+textarea {
+    min-height: 40px;
+    resize: vertical;
+}
+
+
+/* =========================
+   GRUPOS / PILLS
+========================= */
+
+.group {
+    padding: 12px;
+    border: 3px solid #eee;
+    border-radius: 12px;
+    background: #fafafa;
+}
+
+.pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 2px solid #16594d;
+    border-radius: 999px;
+    background: #fff;
+}
+
+.pill2 {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 2px solid #16594d;
+    border-radius: 999px;
+    background: #fff;
+    font-weight: bold;
+}
+
+/* =========================
+   AÇÕES / BOTÕES
+========================= */
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+button {
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.primary {
+    background: #16594d;
+    color: #fff;
+    font-weight: bold;
+}
+
+.ghost {
+    background: #eee;
+    font-weight: bold;
+}
+
+
+.hidden {
+    display: none;
+}
+
+.hint {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: #16594d;
+    opacity: 0.85;
+}
